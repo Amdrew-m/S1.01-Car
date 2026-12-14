@@ -14,6 +14,7 @@ public class Main {
         System.out.println("Modelo: " + vehiculo1.getModel());
         System.out.println("Potencia de: " + vehiculo1.getPower());
 
+
         Car vehiculo2 = new Car("320d", 190.258);
         System.out.println("\n================\n");
         System.out.println("Vehiculo dos es un: " + vehiculo2.getBrand());
