@@ -1,16 +1,16 @@
 public class Car {
 
 
-    private static final String brand = "BMW";
+    private static final String BRAND = "BMW";
     private static String model;
     private final double power;
 
     public static void brake() {
-        System.out.println("\nEl vehículo esta frenando");
+        System.out.println("El vehículo esta frenando");
     }
 
     public void accelerate() {
-        System.out.println("El vehículo esta acelerando\n");
+        System.out.println("El vehículo esta acelerando");
     }
 
     public Car(String model, double power) {
@@ -19,13 +19,13 @@ public class Car {
 
     }
 
-    //Metodos de consultas para atributos private
+
     public String getModel() {
-        return model;
+        return Car.model;
     }
 
     public String getBrand() {
-        return brand;
+        return BRAND;
     }
 
     public double getPower() {
